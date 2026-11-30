@@ -2,9 +2,9 @@
 
 | Day | Topic | Concepts | Task | Resources |
 |-----|-------|----------|------|-----------|
-| Day 1 | Git, GitHub & Dev Environment | Repositories, commits, branches | Set up 100-days-of-ml repo and push README.md| [Kevin Stratvert: How to Use Git and GitHub (YouTube)](https://www.youtube.com/watch?v=tRZGeaHPoaw) |
+| Day 1 | Git, GitHub & Dev Environment | Repositories, commits, branches | Set up 100-days-of-ml repo and push README.md | [Kevin Stratvert: How to Use Git and GitHub (YouTube)](https://www.youtube.com/watch?v=tRZGeaHPoaw) |
+| Day 2 | Python Basics: Data Types & Control | Lists, dicts, conditionals, loops | Build a CLI tool to log study hours | [Kevin Stratvert: How to Start Programming in Python for Beginners (YouTube)](https://www.youtube.com/watch?v=b093aqAZiPU), [python.py](python.py) |
 
-| Day 2 | Python Basics: Data Types & Control | Lists, dicts, conditionals, loops | Build a CLI tool to log study hours | [Kevin Stratvert: How to Start Programming in Python for Beginners (YouTube)](https://www.youtube.com/watch?v=b093aqAZiPU), [Python argparse tutorial](https://docs.python.org/howto/argparse), [python.py](python.py) |
 
 ## Day 2 Notes: Python Basics
 
