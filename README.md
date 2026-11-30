@@ -5,6 +5,9 @@
 | Day 1 | Git, GitHub & Dev Environment | Repositories, commits, branches | Set up 100-days-of-ml repo and push README.md | [Kevin Stratvert: How to Use Git and GitHub (YouTube)](https://www.youtube.com/watch?v=tRZGeaHPoaw) |
 | Day 2 | Python Basics: Data Types & Control | Lists, dicts, conditionals, loops | Build a CLI tool to log study hours | [Kevin Stratvert: How to Start Programming in Python for Beginners (YouTube)](https://www.youtube.com/watch?v=b093aqAZiPU), [python.py](python.py) |
 | Day 3 | Python Functions & Modules | Parameters, return values, importing modules | Write modular text processing functions | [Real Python: Defining Your Own Python Function](https://realpython.com/defining-your-own-python-function/), [Python docs: Modules](https://docs.python.org/3/tutorial/modules.html), [Functions and modules (University of Southampton)](https://www.southampton.ac.uk/~fangohr/teaching/python/book/html/07-functions-modules.html) |
+| Day 4 | NumPy Fundamentals | Arrays, indexing, slicing, basic operations | Statistical analysis of a numerical array | [NumPy: the absolute basics for beginners](https://numpy.org/doc/stable/user/absolute_beginners) |
+| Day 5 | Intro to Pandas DataFrames | Series, DataFrames, indexing, filtering | Load a CSV and extract subset statistics | [10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html) |
+| Day 6 | Data Cleaning with Pandas | Missing values, duplicates, type conversions | Clean a raw, messy customer dataset | [pandas: Working with missing data](https://pandas.pydata.org/pandas-docs/version/2.1/user_guide/missing_data.html), [Pluralsight: Data Cleaning](https://www.pluralsight.com/guides/data-cleaning) |
 
 
 ## Day 2 Notes: Python Basics
